@@ -1,91 +1,159 @@
-# # CipherNorth | Cybersecurity Journey
+# CipherNorth | Cybersecurity Portfolio
 
 **Learn deliberately. Build responsibly. Improve continuously.**
 
-Welcome to CipherNorth.
+Welcome to CipherNorth, an independent cybersecurity learning and technical development portfolio.
 
-This repository documents my development in cybersecurity through structured learning, practical exercises, original technical projects, and independent research.
+This repository documents the development of practical cybersecurity knowledge through structured learning, hands-on experimentation, original Python projects, defensive security investigations, and independent technical research.
 
-It serves as a growing technical portfolio, recording not only what I learn, but how I apply that knowledge to practical problems.
+CipherNorth focuses on building genuine technical capability through practical problem-solving, reproducible experimentation, careful documentation, and continuous improvement.
 
-## Focus Areas
+The objective is not simply to learn cybersecurity concepts, but to understand them, apply them, test them, and communicate the results responsibly.
 
-- **Defensive Security** — Understanding threats, analysing security events, and developing detection capabilities.
-- **Penetration Testing** — Learning security assessment techniques within authorised environments.
-- **Digital Forensics** — Investigating digital evidence, analysing audit records, and understanding incident timelines.
-- **Security Automation** — Using Python and scripting to develop practical security tools and improve workflows.
+---
 
-## Technical Foundations
+## Technical Focus Areas
 
-My development is built around the following core areas:
+- **Defensive Security** — Analysing security events, identifying suspicious activity, and developing detection capabilities.
+- **Penetration Testing** — Learning security assessment methodologies and vulnerability identification within authorised environments.
+- **Digital Forensics** — Investigating digital evidence, examining audit records, and reconstructing security-related timelines.
+- **Security Automation** — Developing Python-based tools to improve security analysis, validation, and investigative workflows.
 
-- Linux and command-line operations
-- Python programming
-- Networking fundamentals
-- Git and version control
-- Core cybersecurity principles
-- Technical documentation and problem-solving
+## Featured Technical Projects
 
-## Featured Project
+The following projects demonstrate the practical application of programming, defensive security concepts, investigation, and technical research.
+
+### CN-001 — Authentication Log Reliability and Detection Research
+
+
+**Disciplines:** Defensive Security | Digital Forensics | Security Automation
+
+**Status:** Research and development in progress
+
+An ongoing research project investigating how timestamp inconsistencies, missing information, event ordering, and variations in Linux authentication log formats can affect automated security detection and forensic event reconstruction.
+
+**Initial technical work:**
+
+- Python-based authentication log analysis.
+- Timestamp parsing and timezone normalization.
+- Exception handling and malformed timestamp validation.
+- Analysis of synthetic SSH authentication records.
+- Initial detection of repeated authentication failures.
+- Controlled testing and documented limitations.
+
+**Project resources:**
+
+- [Project Documentation](07_Projects/01_Authentication_Log_Reliablity/README.md)
+- [Authentication Log Analyzer](07_Projects/01_Authentication_Log_Reliablity/datasets/authentication_log_analyzer.py)
+- [Initial Test Results](07_Projects/01_Authentication_Log_Reliablity/datasets/authentication_log_analyzer_results.md)
+
+### CN-002 — CipherNorth Security Log Analyzer
+
+**Disciplines:** Defensive Security | Security Automation
+
+**Status:** Initial implementation and testing completed
+
+An original Python security analysis tool designed to process authentication logs, validate records, and identify potentially suspicious login activity through chronological analysis and configurable detection rules.
+
+**Technical capabilities:**
+
+- Detection of repeated failed login attempts against individual accounts.
+- Detection of repeated failures originating from individual IP addresses.
+- Identification of successful logins following repeated authentication failures.
+- Detection of potential password spraying across multiple accounts.
+- Rolling ten-minute detection windows.
+- Chronological event processing, including out-of-order timestamps.
+- IPv4 and IPv6 normalization.
+- Unicode-aware processing and defensive input validation.
+- Automated regression and hardening tests.
+- Performance and memory benchmarking.
+
+**Project resources:**
+
+- [Project Documentation](01_FOUNDATIONS/02_Python/PROJECT_02_SECURITY_LOG_ANALYZER/README.md)
+- [Investigation Report](01_FOUNDATIONS/02_Python/PROJECT_02_SECURITY_LOG_ANALYZER/INVESTIGATION_REPORT.md)
+- [Python Source Code](01_FOUNDATIONS/02_Python/PROJECT_02_SECURITY_LOG_ANALYZER/security_log_analyzer.py)
+- [Automated Tests](01_FOUNDATIONS/02_Python/PROJECT_02_SECURITY_LOG_ANALYZER/test_security_log_analyzer.py)
 
 ### Project Frank — Account Activity Investigation
 
-**Python | Audit Logs | Timestamp Analysis | Data Validation**
+**Disciplines:** Cybersecurity | Python Development | Digital Forensics Foundations
 
-Project Frank is an original Python cybersecurity project that examines synthetic account activity records to identify missing information and reconstruct an account activity timeline.
+**Status:** Functional educational prototype
 
-**Key capabilities:**
-- Chronological sorting of timestamped events.
-- Structured audit-log analysis.
-- Detection of missing expected IP-address information.
-- Differentiation between missing information and explicitly recorded removal events.
-- Documented forensic findings and project limitations.
+A Python-based investigation prototype that examines synthetic account activity records, reconstructs an event timeline, identifies missing expected information, and generates structured incident findings.
 
-**Explore the project:**
+**Technical capabilities:**
 
-[Project Frank — Documentation](01_FOUNDATIONS/02_Python/PROJECT_FRANK/README.md)
+- Chronological reconstruction of account activity.
+- Structured audit-record examination and validation.
+- Identification of missing expected IP-address information.
+- Anomaly identification.
+- Evidence-based investigative reporting.
+- Documentation of technical findings and limitations.
 
-[Project Frank — Source Code](01_FOUNDATIONS/02_Python/PROJECT_FRANK/project_frank.py)
+**Project resources:**
 
-## Current Learning
+- [Project Documentation](01_FOUNDATIONS/02_Python/PROJECT_FRANK/README.md)
+- [Python Source Code](01_FOUNDATIONS/02_Python/PROJECT_FRANK/project_frank.py)
 
-I am building a strong technical foundation through hands-on practice, structured study, and progressively more independent projects.
+---
 
-Current development includes Python programming, cybersecurity fundamentals, technical investigations, and practical problem-solving.
+## Technical Foundations
+
+CipherNorth's development is built around several core technical disciplines:
+
+| Discipline | Development Focus |
+|---|---|
+| Python Programming | Programming fundamentals, scripting, data processing, and security automation |
+| Linux | Command-line operations, permissions, processes, system administration, and log analysis |
+| Networking | Network architecture, protocols, addressing, and traffic analysis |
+| Cybersecurity Fundamentals | Authentication, cryptography, vulnerabilities, threats, and risk management |
+| Version Control | Git, GitHub, source control, and technical documentation |
+| Digital Forensics | Evidence handling, event correlation, timeline reconstruction, and investigative reporting |
 
 [Explore Python Development](01_FOUNDATIONS/02_Python/README.md)
 
-## Repository Purpose
+## Current Development
 
-This is an actively developing portfolio. It will continue to grow through:
+Ongoing development includes:
 
-- Structured learning and technical notes.
-- Practical exercises and laboratory work.
-- Original programming projects.
-- Cybersecurity investigations.
-- Independent research and technical documentation.
-- Lessons learned and documented improvements.
+- Expanding Python programming and security automation capabilities.
+- Strengthening networking and Linux fundamentals.
+- Developing defensive security and digital forensics projects.
+- Investigating authentication log reliability and detection engineering.
+- Building reproducible technical experiments.
+- Improving software testing, documentation, and code quality.
+
+New projects and research will be added as they develop.
 
 ## Development Standards
 
 Every project aims to demonstrate:
 
-- Clear objectives and defined scope.
+- Clearly defined objectives and scope.
 - Practical application of technical knowledge.
-- Readable and organised implementation.
-- Reproducible instructions.
-- Documented findings and limitations.
+- Readable, maintainable, and organised implementation.
+- Appropriate validation and testing.
+- Reproducible methods and documented results.
+- Honest reporting of limitations.
 - Responsible and ethical conduct.
 
-All security testing and assessment activities will be conducted in authorised environments.
+All security testing and practical investigations are conducted within authorised environments using synthetic data or appropriately permitted systems.
 
-## The Journey
+## Explore the Portfolio
 
-CipherNorth represents an ongoing commitment to developing genuine technical capability through curiosity, discipline, practical experience, and continuous improvement.
+The portfolio index provides a broader overview of technical projects, learning areas, research, and ongoing development.
 
-This portfolio will grow as new skills are developed and new projects are completed.
+**[Explore the Complete CipherNorth Portfolio Index](PORTFOLIO_INDEX.md)**
 
 ---
+
+## The CipherNorth Philosophy
+
+CipherNorth represents a commitment to developing genuine technical capability through curiosity, discipline, practical experimentation, and continuous improvement.
+
+Progress is demonstrated through the work itself: what is built, how it is tested, what is learned, and how effectively the results are communicated.
 
 **CipherNorth**
 

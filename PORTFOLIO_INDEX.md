@@ -48,26 +48,88 @@ The portfolio progressively develops knowledge and practical experience across s
 
 ## 4. Project Directory
 
-Original technical projects demonstrate the practical application of knowledge through independent development, testing, investigation, and documentation.
+Original technical projects demonstrate the practical application of cybersecurity knowledge through independent development, controlled experimentation, investigation, testing, and documentation.
 
-### Project Frank — Account Activity Investigation
+### CN-001 — Authentication Log Reliability and Detection Research
 
-**Status:** Completed initial project
+**Status:** Research and development in progress
 
-**Technologies:** Python, datetime, structured data, sorting, and conditional logic.
+**Disciplines:** Defensive Security, Digital Forensics, Security Automation
 
-An original cybersecurity investigation using synthetic account activity records to reconstruct an event timeline and identify missing expected IP-address information.
+**Technologies:** Python, datetime, exception handling, synthetic Linux authentication logs
+
+An ongoing research project investigating how timestamp inconsistencies, missing information, event ordering, and variations in authentication log formats can affect automated security detection and forensic event reconstruction.
+
+**Initial technical work includes:**
+
+- Timestamp parsing, timezone handling, and UTC normalization.
+- Exception handling and validation of malformed timestamps.
+- Python-based analysis of synthetic SSH authentication logs.
+- Identification and counting of successful and failed login attempts.
+- Initial threshold-based detection of repeated authentication failures.
+- Controlled testing and documented prototype limitations.
+
+**Project deliverables:**
+
+- [Project Documentation](07_Projects/01_Authentication_Log_Reliablity/README.md)
+- [Authentication Log Analyzer](07_Projects/01_Authentication_Log_Reliablity/datasets/authentication_log_analyzer.py)
+- [Initial Test Results](07_Projects/01_Authentication_Log_Reliablity/datasets/authentication_log_analyzer_results.md)
+
+### CN-002 — CipherNorth Security Log Analyzer
+
+**Status:** Completed initial implementation and testing
+
+**Disciplines:** Defensive Security, Security Automation
+
+**Technologies:** Python, datetime, IP address validation, automated testing, performance benchmarking
+
+An original Python security analysis tool that processes authentication logs, validates records, and identifies potentially suspicious login activity through chronological analysis and configurable detection rules.
+
+**Technical capabilities include:**
+
+- Detection of repeated failed login attempts against individual accounts.
+- Detection of repeated failures originating from individual IP addresses.
+- Identification of successful logins following repeated authentication failures.
+- Detection of potential password spraying across multiple accounts.
+- Rolling ten-minute detection windows and chronological event processing.
+- IPv4 and IPv6 normalization, Unicode-aware processing, and defensive input validation.
+- Automated regression and hardening tests, plus performance benchmarking.
+
+**Project deliverables:**
+
+- [Project Documentation](01_FOUNDATIONS/02_Python/PROJECT_02_SECURITY_LOG_ANALYZER/README.md)
+- [Investigation Report](01_FOUNDATIONS/02_Python/PROJECT_02_SECURITY_LOG_ANALYZER/INVESTIGATION_REPORT.md)
+- [Python Source Code](01_FOUNDATIONS/02_Python/PROJECT_02_SECURITY_LOG_ANALYZER/security_log_analyzer.py)
+- [Automated Tests](01_FOUNDATIONS/02_Python/PROJECT_02_SECURITY_LOG_ANALYZER/test_security_log_analyzer.py)
+
+### Project Frank — Python-Based Account Activity Investigation
+
+**Status:** Functional educational prototype
+
+**Disciplines:** Cybersecurity, Python Development, Digital Forensics Foundations
+
+**Technologies:** Python 3, standard library
+
+A Python-based investigation prototype that examines synthetic account activity records, reconstructs an event timeline, identifies missing expected information, and generates structured incident findings.
+
+**Technical capabilities include:**
+
+- Chronological reconstruction of account activity.
+- Examination and validation of structured event records.
+- Identification of missing expected IP-address information.
+- Anomaly identification and evidence-based reporting.
+- Documentation of investigative findings and technical limitations.
 
 **Project deliverables:**
 
 - [Project Documentation](01_FOUNDATIONS/02_Python/PROJECT_FRANK/README.md)
 - [Python Source Code](01_FOUNDATIONS/02_Python/PROJECT_FRANK/project_frank.py)
 
-### Future Projects
+### Next Development Areas
 
-Additional original projects will be documented here as they are developed and completed.
+Future work will expand the portfolio through additional projects in digital forensics, network security, defensive detection engineering, security automation, and independent technical research.
 
-Each project will include its objectives, implementation, testing, findings, and limitations.
+Each project will document its objectives, methodology, implementation, testing, findings, limitations, and potential improvements.
 
 ## 5. Practical Development
 

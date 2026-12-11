@@ -1,0 +1,50 @@
+test_handles_missing_ping_utility (test_connectivity.TestGatewayConnectivity.test_handles_missing_ping_utility) ... ok
+test_handles_ping_timeout (test_connectivity.TestGatewayConnectivity.test_handles_ping_timeout) ... ok
+test_rejects_invalid_gateway (test_connectivity.TestGatewayConnectivity.test_rejects_invalid_gateway) ... ok
+test_rejects_invalid_gateway_timeout (test_connectivity.TestGatewayConnectivity.test_rejects_invalid_gateway_timeout) ... ok
+test_successful_gateway_ping (test_connectivity.TestGatewayConnectivity.test_successful_gateway_ping) ... ok
+test_unsuccessful_gateway_ping (test_connectivity.TestGatewayConnectivity.test_unsuccessful_gateway_ping) ... ok
+test_handles_connection_refused (test_connectivity.TestTCPConnectivity.test_handles_connection_refused) ... ok
+test_handles_connection_timeout (test_connectivity.TestTCPConnectivity.test_handles_connection_timeout) ... ok
+test_handles_general_socket_error (test_connectivity.TestTCPConnectivity.test_handles_general_socket_error) ... ok
+test_rejects_empty_hostname (test_connectivity.TestTCPConnectivity.test_rejects_empty_hostname) ... ok
+test_rejects_invalid_port (test_connectivity.TestTCPConnectivity.test_rejects_invalid_port) ... ok
+test_rejects_invalid_timeout (test_connectivity.TestTCPConnectivity.test_rejects_invalid_timeout) ... ok
+test_rejects_non_integer_port (test_connectivity.TestTCPConnectivity.test_rejects_non_integer_port) ... ok
+test_successful_tcp_connection (test_connectivity.TestTCPConnectivity.test_successful_tcp_connection) ... ok
+test_handles_dns_resolution_failure (test_dns.TestDNSDiagnostics.test_handles_dns_resolution_failure) ... ok
+test_handles_no_returned_addresses (test_dns.TestDNSDiagnostics.test_handles_no_returned_addresses) ... ok
+test_rejects_empty_hostname (test_dns.TestDNSDiagnostics.test_rejects_empty_hostname) ... ok
+test_rejects_non_string_hostname (test_dns.TestDNSDiagnostics.test_rejects_non_string_hostname) ... ok
+test_rejects_whitespace_hostname (test_dns.TestDNSDiagnostics.test_rejects_whitespace_hostname) ... ok
+test_removes_duplicate_addresses (test_dns.TestDNSDiagnostics.test_removes_duplicate_addresses) ... ok
+test_successful_ipv4_resolution (test_dns.TestDNSDiagnostics.test_successful_ipv4_resolution) ... ok
+test_successful_ipv6_resolution (test_dns.TestDNSDiagnostics.test_successful_ipv6_resolution) ... ok
+test_gateway_check_runs_when_gateway_exists (test_main.TestMainCLI.test_gateway_check_runs_when_gateway_exists) ... ok
+test_gateway_check_skips_when_no_gateway_exists (test_main.TestMainCLI.test_gateway_check_skips_when_no_gateway_exists) ... ok
+test_handles_report_write_error (test_main.TestMainCLI.test_handles_report_write_error) ... ok
+test_invalid_tcp_port_returns_error (test_main.TestMainCLI.test_invalid_tcp_port_returns_error) ... ok
+test_runs_requested_dns_and_tcp_checks (test_main.TestMainCLI.test_runs_requested_dns_and_tcp_checks) ... ok
+test_saves_report_to_requested_file (test_main.TestMainCLI.test_saves_report_to_requested_file) ... ok
+test_finds_default_gateway (test_network_config.TestDefaultGateway.test_finds_default_gateway) ... ok
+test_handles_gateway_command_error (test_network_config.TestDefaultGateway.test_handles_gateway_command_error) ... ok
+test_handles_missing_gateway (test_network_config.TestDefaultGateway.test_handles_missing_gateway) ... ok
+test_collects_both_components (test_network_config.TestNetworkConfiguration.test_collects_both_components) ... ok
+test_collects_interface_addresses (test_network_config.TestNetworkInterfaces.test_collects_interface_addresses) ... ok
+test_excludes_loopback_interface (test_network_config.TestNetworkInterfaces.test_excludes_loopback_interface) ... ok
+test_handles_command_error (test_network_config.TestNetworkInterfaces.test_handles_command_error) ... ok
+test_counts_successful_and_unsuccessful_checks (test_reports.TestReportGenerator.test_counts_successful_and_unsuccessful_checks) ... ok
+test_handles_invalid_network_configuration (test_reports.TestReportGenerator.test_handles_invalid_network_configuration) ... ok
+test_handles_missing_diagnostic_results (test_reports.TestReportGenerator.test_handles_missing_diagnostic_results) ... ok
+test_includes_dns_results (test_reports.TestReportGenerator.test_includes_dns_results) ... ok
+test_includes_error_information (test_reports.TestReportGenerator.test_includes_error_information) ... ok
+test_includes_interpretation_warning (test_reports.TestReportGenerator.test_includes_interpretation_warning) ... ok
+test_includes_multiple_tcp_results (test_reports.TestReportGenerator.test_includes_multiple_tcp_results) ... ok
+test_includes_network_interface_information (test_reports.TestReportGenerator.test_includes_network_interface_information) ... ok
+test_includes_privacy_notice (test_reports.TestReportGenerator.test_includes_privacy_notice) ... ok
+test_rejects_non_dictionary_input (test_reports.TestReportGenerator.test_rejects_non_dictionary_input) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 0.221s
+
+OK

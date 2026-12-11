@@ -1,0 +1,12 @@
+usage: python3 -m src.main [-h] [--dns HOSTNAME] [--tcp HOST PORT]
+                           [--check-gateway] [--output FILE]
+
+Endpoint Connectivity Troubleshooting Toolkit
+
+options:
+  -h, --help       show this help message and exit
+  --dns HOSTNAME   Hostname to resolve. May be supplied more than once.
+  --tcp HOST PORT  Explicit TCP target and port. May be supplied more than
+                   once.
+  --check-gateway  Send a ping request to the configured default gateway.
+  --output FILE    Save the Markdown report to a file instead of printing it.
